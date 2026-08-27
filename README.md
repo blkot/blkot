@@ -2,56 +2,61 @@
 
 # Wang Shenhao
 
-**local-first tools / automation / AI-assisted engineering**
+**local-first software for creative work, media, and AI workflows**
+
+<p>
+  <a href="https://github.com/blkot?tab=repositories">projects</a>
+  ·
+  <a href="https://github.com/blkot?tab=stars">interests</a>
+  ·
+  <a href="https://github.com/blkot/blkot">source</a>
+</p>
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-</p>
-
-<p>
-  <a href="https://github.com/blkot?tab=repositories">Repositories</a>
-  ·
-  <a href="https://github.com/blkot?tab=stars">Interests</a>
-  ·
-  <a href="https://github.com/blkot/blkot">Profile source</a>
-</p>
-
-<p>
-  <img height="155" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=blkot&show_icons=true&theme=transparent&hide_border=true">
-  <img height="155" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blkot&layout=compact&theme=transparent&hide_border=true">
 </p>
 
 </div>
 
----
-
 <table>
   <tr>
-    <td width="33%" align="center">
-      <strong>building</strong><br>
-      local-first tools<br>
-      asset systems<br>
-      self-hosted utilities
+    <td width="50%">
+      <a href="https://github.com/blkot/ProjectComfyGallery"><strong>ProjectComfyGallery</strong></a><br>
+      <sub>ComfyUI media intelligence, evaluation, and analytics</sub>
     </td>
-    <td width="33%" align="center">
-      <strong>stack</strong><br>
-      Python / TypeScript<br>
-      Swift / React<br>
-      FastAPI / Docker
+    <td width="50%">
+      <a href="https://github.com/blkot/Artifactory"><strong>Artifactory</strong></a><br>
+      <sub>A personal model-kit collection OS</sub>
     </td>
-    <td width="33%" align="center">
-      <strong>style</strong><br>
-      small changes<br>
-      useful automation<br>
-      observable systems
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/blkot/ModeruBakappu"><strong>ModeruBakappu</strong></a><br>
+      <sub>Native macOS storage and backup for local LLMs</sub>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/blkot/ComfyUI-tgBridge"><strong>ComfyUI-tgBridge</strong></a><br>
+      <sub>Send generated media and workflow details to Telegram</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/blkot/VideoSearchbyScr"><strong>VideoSearchbyScr</strong></a><br>
+      <sub>Search a local video library by screenshot</sub>
+    </td>
+    <td width="50%">
+      <strong>focus</strong><br>
+      <sub>self-hosted · observable · useful</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>Python · TypeScript · Swift · FastAPI · React · Docker · ComfyUI</sub>
+</p>
 
 <details>
   <summary>Badges from the build log</summary>
