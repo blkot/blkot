@@ -58,6 +58,13 @@
   <sub>Python · TypeScript · Swift · FastAPI · React · Docker · ComfyUI</sub>
 </p>
 
+
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=blkot)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=blkot)
+![Metrics](https://metrics.lecoq.io/blkot?template=classic&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&config.timezone=Asia%2FShanghai)
+
+
+
 <details>
   <summary>Badges from the build log</summary>
 
