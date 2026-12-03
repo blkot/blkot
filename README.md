@@ -1,5 +1,3 @@
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=blkot)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=blkot)
 ![Metrics](/github-metrics.svg)
 
 
